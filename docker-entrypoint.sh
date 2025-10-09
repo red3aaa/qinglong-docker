@@ -14,7 +14,7 @@ fix_config
 pm2 l &>/dev/null
 
 /sync_data.sh &
-sleep 15
+sleep 30
 
 echo -e "======================2. 安装依赖========================\n"
 patch_version
